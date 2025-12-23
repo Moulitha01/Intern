@@ -19,6 +19,9 @@ X_df = pd.DataFrame(
     columns=[f"x{i+1}" for i in range(dimension)]
 )
 
+
+
+
 # Design matrix 
 def design_matrix_full(X, degree):
     N, D = X.shape
